@@ -778,7 +778,8 @@ for classifier_name, errors in classifier_errors.items():
         errors,
         marker='o',
         linewidth=1,
-        alpha=0.7
+        alpha=0.7,
+        label=classifier_name
     )
 
 plt.xlabel("Dimension")
